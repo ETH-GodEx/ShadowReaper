@@ -1,0 +1,23 @@
+# Binaries for programs and plugins
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Output of the go test command
+*.test
+
+# Build output
+/bin/
+/obj/
+
+# Vendor directory
+/vendor/
+
+# IDE/editor files
+.vscode/
+.idea/
+.DS_Store
+
+# Temporary files
+*.out
