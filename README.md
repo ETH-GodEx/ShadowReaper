@@ -78,4 +78,3 @@ Run the command on the corresponding operating system. The included prebuilt bin
 
 Only test systems you own or have explicit permission to assess. Follow the agreed scope, respect service capacity and validate findings responsibly.
 
-**Maintainer:** [Umang Patel](https://github.com/Umang-004)
